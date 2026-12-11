@@ -1,0 +1,14 @@
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\bin\Debug\net8.0\ECommerceSalesAnalytics.exe
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\bin\Debug\net8.0\ECommerceSalesAnalytics.deps.json
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\bin\Debug\net8.0\ECommerceSalesAnalytics.runtimeconfig.json
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\bin\Debug\net8.0\ECommerceSalesAnalytics.dll
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\bin\Debug\net8.0\ECommerceSalesAnalytics.pdb
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\obj\Debug\net8.0\ECommerceSalesAnalytics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\obj\Debug\net8.0\ECommerceSalesAnalytics.AssemblyInfoInputs.cache
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\obj\Debug\net8.0\ECommerceSalesAnalytics.AssemblyInfo.cs
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\obj\Debug\net8.0\ECommerceSalesAnalytics.csproj.CoreCompileInputs.cache
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\obj\Debug\net8.0\ECommerceSalesAnalytics.dll
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\obj\Debug\net8.0\refint\ECommerceSalesAnalytics.dll
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\obj\Debug\net8.0\ECommerceSalesAnalytics.pdb
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\obj\Debug\net8.0\ECommerceSalesAnalytics.genruntimeconfig.cache
+C:\Users\shanm\Downloads\E-Commerce-Sales-Analytics-Engine-Module-2\E-Commerce-Sales-Analytics-Engine-Module-2\ECommerceSalesAnalytics\obj\Debug\net8.0\ref\ECommerceSalesAnalytics.dll
