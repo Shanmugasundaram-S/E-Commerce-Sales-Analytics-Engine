@@ -45,6 +45,3 @@ E-Commerce-Sales-Analytics-Engine/
 Execution Instructions
 1. Open `ECommerceSalesAnalytics.csproj` in Visual Studio.
 2. Build the project and press `Ctrl + F5` to execute.
-
-Learning Outcome
-This project demonstrates the practical use of modern C# features and LINQ operations for data filtering, grouping, sorting, and aggregation.
